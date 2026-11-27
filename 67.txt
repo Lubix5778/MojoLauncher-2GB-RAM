@@ -4,3 +4,6 @@ pawncc.exe "C:\Users\Usuario\Downloads\gungame.pwn" -i"C:\Users\Usuario\Download
 cd /d "C:\Users\Usuario\Downloads\Pawnc-3.10.10-windows\bin"
 
 pawncc.exe "C:\Users\Usuario\Downloads\gungame.pwn" -i"C:\Users\Usuario\Downloads\Pawnc-3.10.10-windows\include" -o"C:\Users\Usuario\Downloads\gungame.amx"
+
+
+https://github.com/openmultiplayer/omp-stdlib
